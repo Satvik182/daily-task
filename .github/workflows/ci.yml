@@ -23,13 +23,15 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 22
-          cache: npm
 
       - name: Install dependencies
+        working-directory: day4-express-middleware
         run: npm ci
 
       - name: Run ESLint
+        working-directory: day4-express-middleware
         run: npm run lint
 
-      - name: Run automated tests
+      - name: Run tests
+        working-directory: day4-express-middleware
         run: npm test
