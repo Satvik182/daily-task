@@ -1,4 +1,4 @@
-function errorHandler(err, req, res, next) {
+function errorHandler(err, req, res, _next) {
   console.error(`[${req.requestId}]`, err.message);
 
   const statusCode = err.statusCode || 500;
